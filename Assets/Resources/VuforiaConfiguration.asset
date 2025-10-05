@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   vuforia:
     vuforiaLicenseKey: AXhXR9//////AAABmSgEkWGmQU9XmiRACGEvpJ0jzT1r7TZ63aesq1mOJ1r9bYZNLtBl9CQFs1o1yW7RRXb+4MJmgTmreF7hBU/FSlFUwp8hjzcVkOrKmEthHYcqk4ezcw9w7Q7v8pC+sHPMasm1E/IZ5OetmS/e7aG4YA+sAvjm4dqDORqUSy91sqSXXvWCRa4wIJLKTZKeGjmNPyMeB4PNExxI2mJOv2iDLm+Cw/GlSrxTdO7Q4vWetzX6n2z/t09vceYsB4/cVSppqoIQ347AWEpu6XAaBrU9PpLkN1LWngtet29Xnipx5oqH4NaWYMBHuZbGBLaAefDM2IOWJOqiVF78CrIu0NnEbsM+zTEKkrvlq/uGMO43iSzd
-    ufoLicenseKey: QWVUWTlBZi8vLy8vQUFBQUtBc2NPSnBKUVVPMmxOVHFBM2sxanZPV1dUZndwRUxIMm5tMWVoQVBGRUxzZkFZMnlrSTRNYXZnZndyYi9FSWppdmlxdjk4Tjl6cFd6WWs3ZGFMTzZQOFg2MW5qemZyT1h2MUhPYitCSGFyRmhhcXI0cjNVbzBYcXUyUXBnV3M1WVorL1dvQTJnZ3BDQUNtalU2UWV6aVpmK2d2dzhqN2VjLzBEa203YmNxcW1zOFZ4aC9MQzZCQTl1VEtCSlU5eDRHZGtWdE05L0xQSG5MbXlpREVrSVJNSjNpcVc1MGNkY1FoSTRHM1FVaFFXeTVWeE0veitiRDNycys5UnFtREUzeDFZN3lOZ1IzcGthOFhPQW1nQUFrNHRJUXNzZzE5VzRJUTRDeTRGMU9QTEsydUNhWklGendwMmNmUEtNREVYQjJ6RjA0M0xnVFNPK1ErWU9nczN6N1kwZFRKWVZFQk5xYjBCdjRhRm1vZ0Q=
+    ufoLicenseKey: QVV1YjNvdi8vLy8vQUFBQUtERW1ROHlmZTAyQm1sN0JHUHV2RHc1eXppSWZrTmZTZlh0YkdVRDhmYjZlS0ROVTdZVlcrdzdaMG9Sb2hxT0dVYUl3KzkzR05hNndmakxUVHJ3dHlJdFA2ekE0K29qTW5lb25PbFlTa2VYd1hsTXdLQmEwLy92cDVkajJCT0FuMEEvMkJOelJBNmczZjA3Q0wzV3RSRnBUcFpzR2JGRlVWdVJXOVN3NmRtNTVVa3kvbiswRnJySlhIVUpJVlVGUlRKUEVJTUtpVCs2SzNoRVNhS1lMbTJvc2s0R2hVWFB4WnRFY1NsVTMyOGNuUSswWGtuaDFYbGRtUmxqajJ6TzRyMUk2cmVnZzZWcUlMSCtYUmVVVjlRcGJVT0JYWG9jUHZrTjNLREhEdzFZdVFzWjdBVXVIM24xd0xNY2laQ25mRmxYWmNCTlVYZWd3ODVEWXgrS1g5RFF4VXRodHpaaHh1ek1pSEFJQisvaXI=
     delayedInitialization: 0
     cameraFocusModeSetting: 2
     cameraDeviceModeSetting: -1
@@ -23,8 +23,8 @@ MonoBehaviour:
     modelTargetRecoWhileExtendedTracked: 1
     shareRecordingsInITunes: 0
     logLevel: 0
-    version: 11.3.4
-    eulaAcceptedVersions: '{"Values":["","0.0","11.3"]}'
+    version: 11.4.4
+    eulaAcceptedVersions: '{"Values":["","0.0","11.3","11.4"]}'
   database:
     disableModelExtraction: 0
   plugins:
