@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 26
-  productGUID: b4e9f47af313a3348be3afe6f2018677
+  productGUID: 90039223b9a497c46b3295dabc3d6453
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -12,8 +12,8 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: 'UNAM '
-  productName: Practica2
+  companyName: none
+  productName: Practica4
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -295,7 +295,7 @@ PlayerSettings:
   - m_BuildTarget: 
     m_Icons:
     - serializedVersion: 2
-      m_Icon: {fileID: 2800000, guid: f0d9bcb0daf31468385cd551f205df5a, type: 3}
+      m_Icon: {fileID: 2800000, guid: d423e9d069000874485282ac4b8b0a52, type: 3}
       m_Width: 128
       m_Height: 128
       m_Kind: 0
@@ -908,14 +908,14 @@ PlayerSettings:
   apiCompatibilityLevelPerPlatform: {}
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: Practica2
+  metroPackageName: Practica4
   metroPackageVersion: 11.4.4.0
   metroCertificatePath: Assets\WSATestCertificate.pfx
   metroCertificatePassword: 
   metroCertificateSubject: Vuforia
   metroCertificateIssuer: Vuforia
   metroCertificateNotAfter: 80a428773e1cd501
-  metroApplicationDescription: Practica2
+  metroApplicationDescription: Practica4
   wsaImages:
     65636: Assets/Common/Icons/UWP/StoreLogo.scale-100.png
     65661: Assets/Common/Icons/UWP/StoreLogo.scale-125.png
@@ -994,10 +994,10 @@ PlayerSettings:
       PointOfService: False
       RecordedCallsFolder: False
       Contacts: False
+      Proximity: False
       InternetClient: True
       CodeGeneration: False
       BackgroundMediaPlayback: False
-      Proximity: False
   metroTargetDeviceFamilies:
     Desktop: False
     Holographic: False
@@ -1056,12 +1056,12 @@ PlayerSettings:
   hmiLogStartupTiming: 0
   hmiCpuConfiguration: 
   apiCompatibilityLevel: 3
-  activeInputHandler: 2
+  activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: c3b75428-ee7d-496b-9f35-50a84ae73e85
+  cloudProjectId: eb8627f9-387f-4b31-9c16-f34d3c27ddf1
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: Practica2 2025-09-15_22-33-23
+  projectName: Practica4
   organizationId: leomartinez17y
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 1
